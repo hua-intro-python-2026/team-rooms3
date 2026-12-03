@@ -1,5 +1,5 @@
 name = "Konstantinos Mylonas"
-background = "I studied Sociology at the University of the Aegean and have worked in IT since 2009, mostly in QA," \
+background = "I studied Sociology at the University of the Aegean and have worked in IT since 2009, mostly in QA" \
 " ending up as a Senior QA Automation Engineer (Ruby/Cucumber) at OpenBet. Since September " \
 "2026 I have been an Agile Delivery Lead at Kaizen."
 scope = "After this course I want to be able to create a Python project from scratch with the correct structure, use Git," \
